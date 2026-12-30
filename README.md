@@ -1,2 +1,102 @@
-# Research-Data-Access-Requests
-Academic requests for access to Iraqi Arabic Instagram Cyberbullying Research Data
+# Research Data Access Requests
+## Iraqi Arabic Instagram Cyberbullying Research
+
+Welcome to the official research data access request repository for the project:
+
+**Iraqi Arabic Instagram Cyberbullying Detection and Classification Using a Hybrid MARBERTv2-CNN-BiLSTM Model.**
+
+This repository provides information for academic researchers interested in requesting access to research materials associated with this project.
+
+## 1. Research Project
+
+The project investigates cyberbullying detection and classification in Iraqi Arabic Instagram comments using a hierarchical classification framework and a hybrid deep learning architecture.
+
+The proposed model integrates:
+
+- MARBERTv2
+- Convolutional Neural Networks (CNN)
+- Bidirectional Long Short-Term Memory (BiLSTM)
+
+## 2. Available Research Materials
+
+Subject to approval, researchers may request access to:
+
+- Research dataset.
+- Python implementation and source code.
+- Experimental results and technical documentation.
+
+Access to each resource is subject to individual review and approval.
+
+## 3. Who Can Request Access?
+
+Requests are welcome from:
+
+- University researchers and academic staff.
+- PhD and Master's students.
+- Research institutions.
+- Researchers working in Arabic NLP, cyberbullying detection, and social media analysis.
+
+## 4. How to Submit a Request
+
+Researchers may submit an access request through the designated research contact email.
+
+The request should include:
+
+1. Full name.
+2. Institutional affiliation.
+3. Institutional or academic email address.
+4. Research position or academic status.
+5. Brief description of the intended research.
+6. Specific dataset or research materials requested.
+7. Intended use of the requested materials.
+
+**Privacy notice:** Please do not publish personal information, private email addresses, or confidential research details in public GitHub Issues. Use private email correspondence for the complete request.
+
+## 5. Review and Approval Process
+
+Each request will be reviewed individually.
+
+The review process considers:
+
+- Academic or scientific purpose.
+- Research relevance.
+- Intended use of the materials.
+- Data protection and ethical considerations.
+- Compliance with applicable platform policies.
+
+Submitting a request does not guarantee approval.
+
+Approved researchers will receive further instructions regarding access and permitted use.
+
+## 6. Data Protection and Research Ethics
+
+The research dataset contains user-generated social media text. Access is therefore controlled to support responsible academic use and protect privacy.
+
+Researchers must not:
+
+- Attempt to identify or contact individuals represented in the dataset.
+- Redistribute the dataset without explicit permission.
+- Use the materials for harassment, targeting, or other harmful purposes.
+- Use the materials for purposes outside the approved research scope.
+
+## 7. Main Research Repository
+
+The source code, documentation, and research materials are maintained separately in a private repository.
+
+**Repository:** Iraqi-Arabic-Instagram-Cyberbullying
+
+Access to the private repository and its research materials is granted only after approval.
+
+## 8. Contact
+
+For academic data access requests, please contact the research owner through the designated academic contact email.
+
+Further contact details and submission instructions will be provided through the official research communication channel.
+
+---
+
+**Research Area:** Arabic Natural Language Processing, Cyberbullying Detection, Deep Learning, and Social Media Analysis.
+
+**Access Type:** Controlled academic access.
+
+**Repository Status:** Public request information; research data remain private.
