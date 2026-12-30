@@ -1,0 +1,54 @@
+
+name: Academic Data Access Request
+description: Submit an initial request for academic access to the Iraqi Arabic Instagram Cyberbullying research materials.
+title: "[Academic Data Access Request]"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Academic Research Data Access
+
+        Thank you for your interest in this research project.
+
+        **Privacy notice:** This is a public GitHub issue. Do not include your name, email address, institutional details, personal information, or confidential research information here.
+
+        To submit your complete request, please email:
+        **ghawan.psv.hum@uodiyala.edu.iq**
+
+        Include your academic affiliation, research purpose, requested materials, and intended use in your private email.
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Requested research materials
+      description: Select the type of material you are interested in.
+      options:
+        - Research dataset
+        - Python source code
+        - Experimental results and documentation
+        - All available research materials
+        - Academic collaboration
+    validations:
+      required: true
+
+  - type: dropdown
+    id: researcher_status
+    attributes:
+      label: Researcher category
+      description: Select the category that best describes your status. Do not provide personal details.
+      options:
+        - University researcher or academic staff
+        - PhD student
+        - Master's student
+        - Research institution
+        - Other
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: email_confirmation
+    attributes:
+      label: Email submission confirmation
+      options:
+        - label: I understand that this GitHub issue is public and will send my complete academic request to the researcher's university email address.
+          required: true
