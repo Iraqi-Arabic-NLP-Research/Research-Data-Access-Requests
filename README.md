@@ -87,16 +87,18 @@ The source code, documentation, and research materials are maintained separately
 
 Access to the private repository and its research materials is granted only after approval.
 
-## 8. Contact
+## 8. Academic Contact and Researcher Identification
 
-For academic data access requests, please contact the research owner through the designated academic contact email.
+**Researcher:** Ghazwan A. Al-Zaid
 
-Further contact details and submission instructions will be provided through the official research communication channel.
+**Institution:** University of Diyala, Iraq.
 
----
+**Academic Email:** ghawan.psv.hum@uodiyala.edu.iq
 
-**Research Area:** Arabic Natural Language Processing, Cyberbullying Detection, Deep Learning, and Social Media Analysis.
+**ORCID:** [0009-0000-8409-6764](https://orcid.org/0009-0000-8409-6764)
 
-**Access Type:** Controlled academic access.
+**GitHub Organization:** [Iraqi-Arabic-NLP-Research](https://github.com/Iraqi-Arabic-NLP-Research)
 
-**Repository Status:** Public request information; research data remain private.
+For dataset access requests, academic collaboration, and research-related inquiries, please contact the researcher through the university email address provided above.
+
+For researcher identification and academic publications, please visit the ORCID profile linked above.
