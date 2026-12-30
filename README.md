@@ -78,27 +78,41 @@ Researchers must not:
 - Redistribute the dataset without explicit permission.
 - Use the materials for harassment, targeting, or other harmful purposes.
 - Use the materials for purposes outside the approved research scope.
-
 ## 7. Main Research Repository
 
-The source code, documentation, and research materials are maintained separately in a private repository.
+The main research repository contains the source code, research documentation, and associated experimental materials for the Iraqi Arabic Instagram Cyberbullying Detection and Classification project.
 
-**Repository:** Iraqi-Arabic-Instagram-Cyberbullying
+**Main Research Repository:**  
+[Iraqi-Arabic-Instagram-Cyberbullying](https://github.com/Iraqi-Arabic-NLP-Research/Iraqi-Arabic-Instagram-Cyberbullying)
 
-Access to the private repository and its research materials is granted only after approval.
+The main research repository is private. Access to restricted research materials is granted only after the research owner reviews and approves an individual request.
 
 ## 8. Academic Contact and Researcher Identification
 
-**Researcher:** Ghazwan A. Al-Zaid
+**Researcher:** Ghazwan A. Al-Zaidi
 
 **Institution:** University of Diyala, Iraq.
 
-**Academic Email:** ghawan.psv.hum@uodiyala.edu.iq
+**Primary Academic Email:**  
+[ghawan.psv.hum@uodiyala.edu.iq](ghawan.psv.hum@uodiyala.edu.iq)
 
-**ORCID:** [0009-0000-8409-6764](https://orcid.org/0009-0000-8409-6764)
+**Additional Contact Email:**  
+[ghazwan.ahmed60@gmail.com](ghazwan.ahmed60@gmail.com)
 
-**GitHub Organization:** [Iraqi-Arabic-NLP-Research](https://github.com/Iraqi-Arabic-NLP-Research)
+**ORCID iD:**  
+[0009-0000-8409-6764](https://orcid.org/0009-0000-8409-6764)
 
-For dataset access requests, academic collaboration, and research-related inquiries, please contact the researcher through the university email address provided above.
+**GitHub Organization:**  
+[Iraqi-Arabic-NLP-Research](https://github.com/Iraqi-Arabic-NLP-Research)
 
-For researcher identification and academic publications, please visit the ORCID profile linked above.
+For dataset access requests, academic collaboration, and research-related inquiries, please use the primary academic email address.
+
+You may use the additional email address for general communication when necessary.
+
+For researcher identification and academic publications, please refer to the ORCID profile linked above.
+
+**Research Area:** Arabic Natural Language Processing, Cyberbullying Detection, Deep Learning, and Social Media Analysis.
+
+**Data Access:** Controlled academic access.
+
+**Research Data Status:** Private and subject to individual approval.
